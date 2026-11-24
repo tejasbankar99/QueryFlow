@@ -1,0 +1,17 @@
+# Dependencies & build outputs
+node_modules/
+frontend/dist/
+backend-springboot/target/
+backend-springboot/uploads/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+ai-realtime-service/.env
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
