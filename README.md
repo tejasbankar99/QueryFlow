@@ -2,7 +2,7 @@
 
 QueryFlow is a full-stack customer support and ticket management platform featuring role-based workflows (Customer, Support Agent, Admin), SLA monitoring, file attachments, real-time Socket.IO updates, and AI-powered ticket intelligence (category/priority triage, summarization, and draft reply suggestions).
 
-## Architecture
+## Architecture of project
 
 - **Frontend (`frontend/`)**: React 18 + TypeScript + Vite + Tailwind CSS + Socket.IO Client (`http://localhost:5173`)
 - **Core Backend (`backend-springboot/`)**: Spring Boot 3.3.5 (Java 21), Spring Security + JWT, Spring Data JPA, MySQL (`http://localhost:8080`)
